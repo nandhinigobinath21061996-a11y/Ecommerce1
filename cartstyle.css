@@ -1,0 +1,289 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: calibri;
+	padding: 20px 80px;
+}
+/*header*/
+header {
+    position: relative;
+}
+.blackbar{
+	background-color: black;
+	color: white;
+	height: 30px;
+	text-align: center;
+}
+.black_u{
+	text-decoration: underline;
+}
+.navbar{
+	height: 50px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.logo p{
+	font-size: 40px;
+	font-weight: bold;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 5px 10px;
+    max-width: 250px; /* max length of search bar */
+    width: 100%;      /* responsive on smaller screens */
+    background-color: white;
+    position: relative;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.search-box i {
+    color: #888;
+    margin-left: 5px;
+    cursor: pointer;
+}
+.navlinks ul
+{
+	display: flex;
+}
+.navlinks ul li
+{
+	list-style: none;
+}
+.navlinks ul li a
+{
+	text-decoration: none;
+	color: black;
+	padding: 16px;
+	display: block;
+}
+.navlinks ul li a:hover
+{
+	background-color: #34495e;
+}
+.btn
+{
+	position: absolute;
+	top: 30px;
+	left: 0;
+	height: 30px;
+	width: 30px;
+	display: none;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	color: black;
+}
+.btn i {
+    font-size: 30px;
+    color: black;
+}
+.heading{
+	margin-left: 70px;
+}
+.cart{
+	/*border: 1px solid black;*/
+	margin-top: 20px;
+	position: relative;
+	display: flex;
+	gap: 20px;
+}
+.leftcart{
+	border: 1px solid lightgrey;
+	border-radius: 20px;
+	display: flex;
+	flex-direction: column;
+	padding: 20px 20px;
+	flex: 1;
+
+}
+.cartitem{
+	display: flex;
+	gap: 20px;
+}
+.cartimg{
+	border-radius: 20px;
+}
+.ali1,.ali2{
+	display: flex;
+	justify-content: space-between;
+}
+.greycr{
+	color: grey;
+}
+.btn1{
+	color: black;
+	background-color: lightgrey;
+	padding: 10px;
+	border-radius: 20px;
+	border: none;
+}
+.rightcart{
+	flex: 1;
+	padding: 20px 20px;
+	border: 1px solid lightgrey;
+	border-radius: 20px;
+}
+.redtext{
+	color: red;
+}
+.summ{
+	display: flex;
+	justify-content: space-between;
+}
+.sumright{
+	font-weight: bold;
+}
+.bt1{
+	border: none;
+	background-color: lightgrey;
+	color: grey;
+	padding: 10px 60px;
+	border-radius: 20px;
+}
+.bt2{
+	border: none;
+	background-color: black;
+	color: white;
+	padding: 10px 20px;
+	border-radius: 20px;
+}
+.bt3{
+	border: none;
+	background-color: black;
+	color: white;
+	padding: 10px 50px;
+	border-radius: 20px;
+	
+}
+.box{
+	background-color: black;
+	border-radius: 20px;
+	display: flex;
+	display: flex;
+    align-items: center;
+    padding: 40px 90px;
+}
+.box1{
+	flex: 1;
+	color: white;
+	/*max-width: 200px;*/
+}
+.box2{
+	flex: 1;
+	position: relative;
+
+}
+.email{
+	border-radius: 30px;
+	padding: 10px 50px;
+	
+}
+.box2 button{
+	border-radius: 30px;
+	padding: 10px 60px;
+	margin-top: 15px;
+}
+.box2 img{
+	position: absolute;
+	left: 8px;
+    top: 13px;
+}
+.lastcon{
+	display: flex;
+	justify-content: space-between;
+	padding: 20px 30px;
+}
+.l1 p{
+	max-width: 150px;
+}
+.right i{
+	font-size: 25px;
+}
+.final{
+	display: flex;
+	justify-content: space-between;
+	margin-top: 15px;
+	padding: 15px;
+}
+
+
+
+@media (max-width: 780px)
+{
+	.btn
+	{
+		display: flex;
+	}
+
+	.navlinks
+	{
+		display: none;
+		width: 100%
+	}
+	.search-box {
+        border: none;
+        padding: 0;
+        max-width: auto;
+        background: transparent;
+    }
+
+    .search-box input {
+        display: none;   /* hide input */
+    }
+
+    .search-box i {
+        font-size: 20px;
+        color: black;
+        cursor: pointer;
+    }
+    .cart{
+    	display: flex;
+    	flex-direction: column;
+    }
+    .leftcart{
+    	order: 1;
+    }
+    .rightcart{
+    	order: 2;
+    }
+
+    .box{
+    	margin-top: 30px;
+    	flex-direction: column;
+  	   align-items: center;
+  }
+  .box1{
+  	order: 1;
+  }
+  .box2{
+  	order: 2;
+  }
+  .l1{
+  	display: column;
+  	justify-content: center;
+  }
+  .l2,.l3,.l4,.l5{
+  	display: none;
+  }
+  .final{
+  	display: none;
+  }
+  .hori{
+  	display: none;
+  }
+}
